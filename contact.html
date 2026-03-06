@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Rustique Recipes</title>
+    <!-- Preload critical resources -->
+    <link rel="preload" as="style" href="styles.css">
+    <!-- DNS Prefetch for CDNs -->
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    <!--Font awesome CDN-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css" />
+    <!--Scroll reveal CDN (deferred)-->
+    <script defer src="https://unpkg.com/scrollreveal"></script>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav class="nav">
+      <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+        <i class="fas fa-times"></i>
+      </div>
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Rustique Recipes logo" />
+      </a>
+      <ul class="nav-list">
+        <li class="nav-item">
+          <a href="index.html" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="menu.html" class="nav-link">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a href="reservations.html" class="nav-link">Reservations</a>
+        </li>
+        <li class="nav-item">
+          <a href="news.html" class="nav-link">News</a>
+        </li>
+        <li class="nav-item">
+          <a href="shop.html" class="nav-link">Shop</a>
+        </li>
+        <li class="nav-item">
+          <a href="contact.html" class="nav-link active">Contact</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="discover-our-story">
+    <div class="resturant-info">
+      <div class="resturant-description padding-right animate-left">
+        <div class="global-headline">
+          <h2 class="sub-headline">
+            <span class="first-letter">G</span>et in
+          </h2>
+          <h1 class="headline headline-dark">Touch</h1>
+          <div class="asterisk">
+            <i class="fas fa-asterisk"></i>
+          </div>
+        </div>
+        <p>We’d love to hear from you. Send us a message or drop by the bistro.</p>
+        <form class="contact-form" style="margin-top:2rem; max-width:500px;">
+          <div style="margin-bottom:1rem;"><input type="text" placeholder="Name" style="width:100%; padding:0.8rem;" required></div>
+          <div style="margin-bottom:1rem;"><input type="email" placeholder="Email" style="width:100%; padding:0.8rem;" required></div>
+          <div style="margin-bottom:1rem;"><textarea placeholder="Message" style="width:100%; padding:0.8rem; height:120px;" required></textarea></div>
+          <button class="btn body-btn" type="submit">Send</button>
+        </form>
+      </div>
+      <div class="resturant info-img animate-right">
+        <img src="images/our-story-1.jpg" alt="contact us" loading="lazy">
+      </div>
+    </div>
+  </section>
+  <section class="padding-top">
+    <address style="font-size:1.6rem; line-height:2;">
+      <strong>Rustique Recipies</strong><br>
+      123 Country Lane<br>
+      Countryside, CA 90210<br>
+      Phone: (555) 123-4567<br>
+      Email: info@rustiquerecipies.com
+    </address>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="back-to-top">
+      <a href="#hero"><i class="fas fa-chevron-up"></i></a>
+    </div>
+    <div class="footer-content">
+      <div class="footer-content-about animate-top">
+        <h4>About Rustique Recipes</h4>
+        <div class="asterisk"><i class="fas fa-asterisk"></i></div>
+        <p class="mbe-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, neque nulla. In ullam sunt odio, eveniet amet alias. Minus dicta, distinctio ipsam architecto consequuntur molestias corporis eum nemo dolores sunt?</p>
+        <div class="footer-content-divider animate-bottom">
+  <div class="social-media">
+    <h4>Follow along</h4>
+    <ul class="social-icons">
+      <li><a href="https://wa.me/0116211329"><i class="fab fa-whatsapp"></i></a></li>
+      <li><a href="https://instagram.com/rustique_recipes"><i class="fab fa-instagram"></i></a></li>
+      <li><a href="https://www.tiktok.com/@rustique_recipes"><i class="fab fa-tiktok"></i></a></li>
+      <li><a href="https://facebook.com/rustique_recipes"><i class="fab fa-facebook"></i></a></li>
+    </ul>
+  </div>
+  <div class="newsletter-container">
+    <h4>Newsletter</h4>
+    <form action="" class="newsletter-form">
+      <input type="text" class="newsletter-input" placeholder="Your email adress...">
+      <button class="newsletter-btn" name="button-newsletter" type="submit"><i class="fas fa-envelopse"></i></button>
+    </form>
+  </div>
+  <div class="designer">
+    Designed by <a href="https://wa.me/0115752108">Ronnie</a>
+  </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+<script defer src="main.js"></script>
+</body>
+</html>
