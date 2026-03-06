@@ -73,6 +73,8 @@ header {
 	justify-content: center;
 	height: 7.2rem;
 	padding-top: 2.5rem;
+	position: relative;
+	z-index: 2000;
 }
 
 .menu-toggle {
@@ -102,10 +104,11 @@ header {
 	display: flex;
 	flex-direction: column;
 	justify-content: space-around;
-	z-index: 1250;
+	z-index: 2000; /* ensure menu sits above everything */
 	transform: translateX(-100%);
 	transition: transform 0.5s;
 }
+
 
 .mbe-2{
  margin-block-end: 1.5rem
@@ -136,6 +139,7 @@ header {
 }
 .open .nav-list {
 	transform: translateX(0);
+	top: 0;
 }
 
 .open .nav::before {
@@ -187,6 +191,7 @@ header {
 	text-align: center;
 	position: relative;
 	overflow: hidden;
+	padding-top: 7.2rem; /* avoid header overlap */
 }
 
 .hero-video {
