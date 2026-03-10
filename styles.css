@@ -110,11 +110,27 @@ header {
 }
 
 
-.mbe-2{
- margin-block-end: 1.5rem
+/* Mobile menu overlay */
+body.menu-open {
+	overflow: hidden;
 }
-.mbe-3{
- margin-block-end: 2.5rem
+
+.menu-overlay {
+	display: none;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.8);
+	z-index: 999;
+	opacity: 0;
+	transition: opacity 0.3s ease;
+}
+
+body.menu-open .menu-overlay {
+	display: block;
+	opacity: 1;
 }
 
 .nav::before {
@@ -205,7 +221,20 @@ header {
 }
 
 .hero .container {
-	position: relative;
+	position: rela
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	tive;
 	z-index: 1;
 }
 
@@ -663,6 +692,317 @@ footer {
 
 	.newsletter-btn {
 		margin-left: 7.5rem;
+	}
+}
+
+/* =============================================
+   MOBILE RESPONSIVE STYLES (Phone/Tablet)
+   ============================================= */
+
+/* Base mobile styles */
+@media screen and (max-width: 899px) {
+	/* HTML & Body */
+	html {
+		font-size: 8px;
+	}
+
+	body {
+		-webkit-overflow-scrolling: touch;
+		-webkit-tap-highlight-color: transparent;
+	}
+
+	/* Container */
+	.container {
+		padding: 0 1.5rem;
+	}
+
+	/* Header */
+	header {
+		position: fixed;
+		top: 0;
+		left: 0;
+		right: 0;
+		z-index: 1000;
+		/* iOS safe area support */
+		padding-top: env(safe-area-inset-top, 0);
+	}
+
+	/* Navigation */
+	.nav {
+		height: 6rem;
+		padding-top: 1.5rem;
+		justify-content: flex-start;
+		padding-left: 1.5rem;
+	}
+
+	/* Logo */
+	.logo {
+		margin-right: auto;
+		z-index: 1501;
+	}
+
+	.logo img {
+		width: 60px;
+		height: 60px;
+	}
+
+	/* Menu Toggle - Fixed positioning for mobile */
+	.menu-toggle {
+		position: fixed;
+		top: 50%;
+		right: 1.5rem;
+		transform: translateY(-50%);
+		font-size: 2.8rem;
+		z-index: 1500;
+		padding: 1rem;
+		/* iOS safe area */
+		padding-right: calc(1.5rem + env(safe-area-inset-right, 0));
+		/* Improve tap target */
+		width: 50px;
+		height: 50px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	/* Mobile Navigation List */
+	.nav-list {
+		width: 100%;
+		max-width: 300px;
+		height: 100vh;
+		padding: 6rem 2rem 2rem;
+		background-color: var(--main-font-color-dark);
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		gap: 0;
+		z-index: 1400;
+		/* iOS safe area */
+		padding-left: calc(2rem + env(safe-area-inset-left, 0));
+		padding-bottom: calc(2rem + env(safe-area-inset-bottom, 0));
+	}
+
+	.nav-item {
+		margin: 0;
+		padding: 1.5rem 0;
+		border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+	}
+
+	.nav-link {
+		font-size: 2rem;
+		padding: 0.5rem 0;
+		display: block;
+	}
+
+	/* Hero Section */
+	.hero {
+		height: 100vh;
+		height: 100dvh; /* Dynamic viewport height for mobile */
+		padding-top: 6rem;
+		padding-top: calc(6rem + env(safe-area-inset-top, 0));
+	}
+
+	.sub-headline {
+		font-size: 5rem;
+	}
+
+	.first-letter {
+		font-size: 6rem;
+	}
+
+	.headline {
+		font-size: 2.8rem;
+		letter-spacing: 0.3rem;
+	}
+
+	.headline-description h5 {
+		font-size: 1.2rem;
+		letter-spacing: 1px;
+	}
+
+	/* Buttons */
+	.cta-btn {
+		padding: 1rem 1.5rem;
+		font-size: 1.2rem;
+	}
+
+	.btn {
+		padding: 1rem 1.5rem;
+	}
+
+	/* Sections */
+	section {
+		padding: 4rem 0;
+	}
+
+	/* Global Headline */
+	.global-headline {
+		margin-top: 2rem;
+	}
+
+	.global-headline .sub-headline {
+		font-size: 4rem;
+	}
+
+	/* Restaurant Info */
+	.resturant-info {
+		flex-direction: column;
+	}
+
+	.resturant-description {
+		padding-right: 0 !important;
+		margin-bottom: 3rem;
+		order: 2;
+	}
+
+	.resturant-description.padding-right,
+	.padding-right {
+		padding-right: 0;
+	}
+
+	.info-img,
+	.resturant.info-img {
+		order: 1;
+		margin-bottom: 2rem;
+	}
+
+	/* Image Group */
+	.image-group {
+		grid-template-columns: 1fr 1fr;
+		gap: 1rem;
+		margin-bottom: 2rem;
+	}
+
+	/* Background Images */
+	.tasteful-recipes,
+	.perfect-blend {
+		min-height: 50vh;
+	}
+
+	/* Footer */
+	footer {
+		padding: 5rem 0;
+		padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0));
+	}
+
+	.back-to-top {
+		width: 5rem;
+		height: 5rem;
+		top: -2.5rem;
+	}
+
+	.back-to-top i {
+		padding: 1.5rem;
+		font-size: 1.5rem;
+	}
+
+	.footer-content h4 {
+		font-size: 1.6rem;
+		margin-bottom: 2rem;
+	}
+
+	.social-icons {
+		margin-bottom: 3rem;
+		flex-wrap: wrap;
+	}
+
+	.social-icons i {
+		padding: 0.8rem 1.2rem;
+		font-size: 1.8rem;
+	}
+
+	.newsletter-form {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.newsletter-input {
+		max-width: 100%;
+		margin-bottom: 1rem;
+	}
+
+	.newsletter-btn {
+		position: relative;
+		margin-left: 0;
+		top: 0;
+		transform: none;
+		padding: 1rem 2rem;
+	}
+
+	.footer-content-divider {
+		flex-direction: column;
+		gap: 3rem;
+	}
+
+	.designer {
+		font-size: 1.2rem;
+	}
+
+	/* Form elements */
+	input,
+	textarea,
+	select {
+		font-size: 16px !important; /* Prevents iOS zoom on focus */
+		-webkit-appearance: none;
+		appearance: none;
+		border-radius: 0.4rem;
+	}
+
+	input:focus,
+	textarea:focus {
+		outline: 2px solid var(--secondary-font-color);
+		outline-offset: 2px;
+	}
+}
+
+/* Extra small phones */
+@media screen and (max-width: 380px) {
+	html {
+		font-size: 7px;
+	}
+
+	.sub-headline {
+		font-size: 4rem;
+	}
+
+	.first-letter {
+		font-size: 5rem;
+	}
+
+	.headline {
+		font-size: 2.2rem;
+	}
+
+	.image-group {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Utility Classes */
+.padding-top {
+	padding-top: 4rem;
+}
+
+.mbe-2 {
+	margin-block-end: 1.5rem;
+}
+
+.mbe-3 {
+	margin-block-end: 2.5rem;
+}
+
+/* Touch-friendly improvements */
+a,
+button,
+.nav-link {
+	touch-action: manipulation;
+	-webkit-tap-highlight-color: transparent;
+}
+
+/* Smooth scrolling for mobile */
+@media (prefers-reduced-motion: no-preference) {
+	html {
+		scroll-behavior: smooth;
 	}
 }
 

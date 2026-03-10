@@ -5,9 +5,35 @@ const selectElement = function(element) {
 
 let menuToggler = selectElement(".menu-toggle");
 let body = selectElement("body");
+let navList = selectElement(".nav-list");
+let navLinks = document.querySelectorAll(".nav-link");
 
+// Toggle menu
 menuToggler.addEventListener("click", function() {
 	body.classList.toggle("open");
+});
+
+// Close menu when clicking a nav link
+navLinks.forEach(function(link) {
+	link.addEventListener("click", function() {
+		body.classList.remove("open");
+	});
+});
+
+// Close menu when clicking outside (on the overlay)
+document.addEventListener("click", function(event) {
+	if (body.classList.contains("open") && 
+		!event.target.closest(".nav") && 
+		!event.target.closest(".menu-toggle")) {
+		body.classList.remove("open");
+	}
+});
+
+// Close menu on escape key
+document.addEventListener("keydown", function(event) {
+	if (event.key === "Escape" && body.classList.contains("open")) {
+		body.classList.remove("open");
+	}
 });
 
 // Scroll reveal
